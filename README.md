@@ -126,10 +126,14 @@ Through this project, I practised:
 - Vehicle listings use sample information.
 - No database, user authentication, or online payment system is implemented.
 
-## 👨‍💻 Author
+## 👥 Group Members
+
+| Umar Azim | 26F-0733 
+| Aryan Zahid | 26F-0526
+| Moiz Khalid | 26F-0535 
 
 **Project:** AutoHub – Car Sales Website  
-**Developed as:** University ICT Project  
+**Course:** Information and Communication Technology (ICT)  
 **Technologies:** HTML5 and CSS3
 
 ---
