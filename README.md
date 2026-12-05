@@ -134,7 +134,7 @@ Through this project, I practised:
 
 **Project:** AutoHub – Car Sales Website  
 **Course:** Information and Communication Technology (ICT)  
-**Technologies:** HTML5 and CSS3
+**Technologies:** HTML and CSS
 
 ---
 
